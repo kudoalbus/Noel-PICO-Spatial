@@ -6,7 +6,7 @@
 
 **PICO Space Pro**　·　Kotlin + PICO Spatial SDK　·　1.0.1
 
-[下载体验版 APK](https://github.com/kudoalbus/Noel-PICO-Spatial/releases/download/v1.0.1/Noel-PICO-1.0.1.apk)　·　[原始提示词图片](docs/original-prompt.jpg)　·　[作品图标](app/src/main/res/drawable-nodpi/noel.png)　·　[六张玩法图](docs/Gameplay)
+[下载源码](https://github.com/kudoalbus/Noel-PICO-Spatial/archive/refs/heads/main.zip)　·　[原始提示词图片](docs/original-prompt.jpg)　·　[作品图标](app/src/main/res/drawable-nodpi/noel.png)　·　[六张玩法图](docs/Gameplay)
 
 ## 从桌面到房间
 
@@ -28,7 +28,7 @@
 
 ## 安装与设置
 
-- 下载上方 APK，使用 PICO 开发工具或 ADB 安装。测试设备为 PICO Space Pro，系统版本 6.3.0。体验包使用 Android 调试签名，包名为 `studio.evergreen.noel`。
+- 下载源码，按下方步骤编译 APK，再使用 PICO 开发工具或 ADB 安装。测试设备为 PICO Space Pro，系统版本 6.3.0。调试包名为 `studio.evergreen.noel`。
 - 首次进入房间时，请允许手部追踪。没有该权限时，仍可用面板上的「召唤」「旋转」「点灯」和「全亮预览」观看动画。
 - 默认落点在前方 3.35 米，树高 4.54 米。可在「设置」中改为 1.8 或 2.4 米。为便于在房间里走动，请面向开阔的地面召唤树木。放置时不会自动避开家具。
 - 如需记住房间中的树位，可点击「存树位」，按系统提示允许空间数据后再保存。下次进入时应用尝试恢复锚点。未能定位时，点「放到面前」可重新放置。应用不需要联网，不会保存相机画面。
